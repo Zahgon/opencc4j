@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.datamap.impl;
 
 import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.support.data.impl.OpenccDatas;
-
 import java.util.List;
 import java.util.Map;
 
@@ -20,22 +19,21 @@ public class DataMapTaiwan extends AbstractDataMap {
 
     @Override
     public Map<String, List<String>> tsPhrase() {
-        return OpenccDatas.twTsPhrase().data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> tsChar() {
-        return OpenccDatas.twTsChar().data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stPhrase() {
-        return OpenccDatas.twStPhrase().data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stChar() {
-        return OpenccDatas.twStChar().data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

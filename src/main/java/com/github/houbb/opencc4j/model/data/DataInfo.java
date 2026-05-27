@@ -22,19 +22,18 @@ public class DataInfo {
     private Map<String, List<String>> dataMap;
 
     public String getName() {
-        return name;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setName(String name) {
-        this.name = name;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public Map<String, List<String>> getDataMap() {
-        return dataMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setDataMap(Map<String, List<String>> dataMap) {
-        this.dataMap = dataMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

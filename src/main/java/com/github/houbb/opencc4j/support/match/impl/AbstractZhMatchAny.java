@@ -1,7 +1,6 @@
 package com.github.houbb.opencc4j.support.match.impl;
 
 import com.github.houbb.opencc4j.core.ZhConvertCoreContext;
-
 import java.util.List;
 
 /**
@@ -14,12 +13,6 @@ public abstract class AbstractZhMatchAny extends AbstractZhMatch {
 
     @Override
     protected boolean doMatch(String text, List<String> chars, ZhConvertCoreContext context) {
-        for(String charSeg : chars) {
-            if(matchCondition(text, charSeg, context)) {
-                return true;
-            }
-        }
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

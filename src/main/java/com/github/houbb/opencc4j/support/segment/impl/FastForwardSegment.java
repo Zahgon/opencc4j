@@ -4,7 +4,6 @@ import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.nlp.common.segment.ICommonSegment;
 import com.github.houbb.nlp.common.segment.impl.CommonSegments;
 import com.github.houbb.opencc4j.support.segment.trie.OpenccTrieTreeMap;
-
 import java.util.List;
 
 /**
@@ -24,7 +23,6 @@ public class FastForwardSegment extends AbstractSegment {
 
     @Override
     protected List<String> doSeg(String original) {
-        return SEGMENT.segment(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

@@ -16,7 +16,6 @@ import com.github.houbb.opencc4j.support.match.ZhMatch;
 import com.github.houbb.opencc4j.support.match.ZhMatches;
 import com.github.houbb.opencc4j.support.segment.Segment;
 import com.github.houbb.opencc4j.support.segment.impl.Segments;
-
 import java.util.List;
 
 /**
@@ -80,7 +79,8 @@ public class ZhConvertBootstrap implements ZhConvert {
      * 构造器私有化
      * @since 1.2.0
      */
-    private ZhConvertBootstrap(){}
+    private ZhConvertBootstrap() {
+    }
 
     /**
      * 每次获取全新的对象
@@ -88,7 +88,7 @@ public class ZhConvertBootstrap implements ZhConvert {
      * @since 1.1.0
      */
     public static ZhConvertBootstrap newInstance() {
-        return new ZhConvertBootstrap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -111,9 +111,7 @@ public class ZhConvertBootstrap implements ZhConvert {
      * @return 引导类本身
      */
     public ZhConvertBootstrap segment(final Segment segment) {
-        ArgUtil.notNull(segment, "segment");
-        this.segment = segment;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -124,38 +122,23 @@ public class ZhConvertBootstrap implements ZhConvert {
      * @since 1.7.0
      */
     public ZhConvertBootstrap dataMap(IDataMap dataMap) {
-        ArgUtil.notNull(dataMap, "dataMap");
-
-        this.dataMap = dataMap;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertBootstrap zhChar(ZhChar zhChar) {
-        ArgUtil.notNull(zhChar, "zhChar");
-
-        this.zhChar = zhChar;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertBootstrap unitConvert(UnitConvert unitConvert) {
-        ArgUtil.notNull(unitConvert, "unitConvert");
-
-        this.unitConvert = unitConvert;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertBootstrap isSimpleMatch(ZhMatch isSimpleMatch) {
-        ArgUtil.notNull(isSimpleMatch, "isSimpleMatch");
-
-        this.isSimpleMatch = isSimpleMatch;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertBootstrap isTraditionalMatch(ZhMatch isTraditionalMatch) {
-        ArgUtil.notNull(isTraditionalMatch, "isTraditionalMatch");
-
-        this.isTraditionalMatch = isTraditionalMatch;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -163,26 +146,17 @@ public class ZhConvertBootstrap implements ZhConvert {
      * @return this
      */
     public ZhConvertBootstrap init() {
-        this.context = ZhConvertCoreContext
-                .newInstance()
-                .zhChars(zhChar)
-                .segment(segment)
-                .unitConvert(unitConvert)
-                .dataMap(dataMap)
-                .isSimpleMatch(isSimpleMatch)
-                .isTraditionalMatch(isTraditionalMatch);
-
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toSimple(String original) {
-        return zhConvertCore.toSimple(original, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public String toTraditional(String original) {
-        return zhConvertCore.toTraditional(original, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -194,76 +168,74 @@ public class ZhConvertBootstrap implements ZhConvert {
     @Override
     @Deprecated
     public List<String> doSeg(String original) {
-        if(StringUtil.isEmpty(original)) {
+        if (StringUtil.isEmpty(original)) {
             return Guavas.newArrayList();
         }
-
         return this.segment.seg(original);
     }
 
     @Override
     public List<String> simpleList(String original) {
-        return zhConvertCore.simpleList(original, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public List<String> traditionalList(String original) {
-        return zhConvertCore.traditionalList(original, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isSimple(char c) {
-        return zhConvertCore.isSimple(c, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isSimple(String charOrPhrase) {
-        return zhConvertCore.isSimple(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean containsSimple(String charOrPhrase) {
-        return zhConvertCore.containsSimple(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isTraditional(char c) {
-        return zhConvertCore.isTraditional(c, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isTraditional(String charOrPhrase) {
-        return zhConvertCore.isTraditional(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean containsTraditional(String charOrPhrase) {
-        return zhConvertCore.containsTraditional(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isChinese(char c) {
-        return zhConvertCore.isChinese(c, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean isChinese(String charOrPhrase) {
-        return zhConvertCore.isChinese(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public boolean containsChinese(String charOrPhrase) {
-        return zhConvertCore.containsChinese(charOrPhrase, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public List<String> toSimple(char c) {
-        return zhConvertCore.toSimple(c, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public List<String> toTraditional(char c) {
-        return zhConvertCore.toTraditional(c, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

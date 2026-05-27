@@ -5,7 +5,6 @@ import com.github.houbb.heaven.util.util.ArrayUtil;
 import com.github.houbb.heaven.util.util.CollectionUtil;
 import com.github.houbb.opencc4j.constant.AppConstant;
 import com.github.houbb.opencc4j.exception.Opencc4jRuntimeException;
-
 import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.InputStream;
@@ -24,7 +23,8 @@ import java.util.*;
  */
 public final class DataUtil {
 
-    private DataUtil(){}
+    private DataUtil() {
+    }
 
     /**
      * 构建数据集合
@@ -36,26 +36,7 @@ public final class DataUtil {
      * @see Collections#unmodifiableMap(Map) 保证字典数据不被外部修改
      */
     public static Map<String, List<String>> buildDataMap(final String path) {
-        try(InputStream is = DataUtil.class.getResourceAsStream(path);
-            BufferedReader e = new BufferedReader(new InputStreamReader(is, Charset.forName(AppConstant.DEFAULT_CHARSET)))) {
-            Map<String, List<String>> map = new HashMap<>();
-            while (e.ready()) {
-                String entry = e.readLine();
-                if (StringUtil.isEmpty(entry)) {
-                    continue;
-                }
-                String[] strings = StringUtil.splitByAnyBlank(entry);
-
-                // 构建值
-                List<String> values = buildValueList(strings);
-                if(CollectionUtil.isNotEmpty(values)) {
-                    map.put(strings[0], values);
-                }
-            }
-            return map;
-        } catch (IOException e) {
-            throw new Opencc4jRuntimeException("Dict 数据加载失败!", e);
-        }
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -66,14 +47,12 @@ public final class DataUtil {
      */
     private static List<String> buildValueList(final String[] strings) {
         List<String> resultList = new ArrayList<>();
-
-        for(int i = 1; i < strings.length; i++) {
+        for (int i = 1; i < strings.length; i++) {
             String value = strings[i];
-            if(!AppConstant.EMPTY_RESULT.equals(value)) {
+            if (!AppConstant.EMPTY_RESULT.equals(value)) {
                 resultList.add(value);
             }
         }
-
         return resultList;
     }
 
@@ -88,26 +67,7 @@ public final class DataUtil {
      * @since 1.7.0
      */
     public static Map<String, List<String>> buildDataMapReverse(final String path) {
-        try(InputStream is = DataUtil.class.getResourceAsStream(path);
-            BufferedReader e = new BufferedReader(new InputStreamReader(is, Charset.forName(AppConstant.DEFAULT_CHARSET)))) {
-            Map<String, List<String>> map = new HashMap<>();
-            while (e.ready()) {
-                String entry = e.readLine();
-                if (StringUtil.isEmpty(entry)) {
-                    continue;
-                }
-                String[] strings = StringUtil.splitByAnyBlank(entry);
-
-                // 构建值
-                List<String> values = buildValueListReverse(strings);
-                if(CollectionUtil.isNotEmpty(values)) {
-                    map.put(strings[strings.length-1], values);
-                }
-            }
-            return map;
-        } catch (IOException e) {
-            throw new Opencc4jRuntimeException("Dict 数据加载失败!", e);
-        }
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -119,7 +79,6 @@ public final class DataUtil {
      */
     private static List<String> buildValueListReverse(final String[] strings) {
         List<String> resultList = new ArrayList<>();
-
         // 默认取第一个？
         resultList.add(strings[0]);
         return resultList;
@@ -133,14 +92,7 @@ public final class DataUtil {
      * @return 合并后的结果
      */
     public static Map<String, List<String>> merge(Map<String, List<String>> firstMap, Map<String, List<String>>... others) {
-        if(ArrayUtil.isEmpty(others)) {
-            return firstMap;
-        }
-
-        List<Map<String, List<String>>> allList = new ArrayList<>();
-        allList.add(firstMap);
-        allList.addAll(Arrays.asList(others));
-        return merge(allList);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -150,18 +102,7 @@ public final class DataUtil {
      * @return 合并后的结果
      */
     public static Map<String, List<String>> merge(List<Map<String, List<String>>> allDataMap) {
-        if(CollectionUtil.isEmpty(allDataMap)) {
-            return Collections.emptyMap();
-        }
-        if(allDataMap.size() == 1) {
-            return allDataMap.get(0);
-        }
-
-        Map<String, List<String>> resultMap = new HashMap<>();
-        for(Map<String, List<String>> map : allDataMap) {
-            resultMap.putAll(map);
-        }
-        return resultMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -172,15 +113,8 @@ public final class DataUtil {
      * @since 1.12.0
      * @return 合并后的结果
      */
-    public static Map<String, List<String>> chains(
-            final Map<String, List<String>> data,
-            final Map<String, List<String>>... dataOther) {
-        List<Map<String, List<String>>> allList = new ArrayList<>();
-        allList.add(data);
-        if(ArrayUtil.isNotEmpty(dataOther)) {
-            allList.addAll(Arrays.asList(dataOther));
-        }
-        return chains(allList);
+    public static Map<String, List<String>> chains(final Map<String, List<String>> data, final Map<String, List<String>>... dataOther) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -190,48 +124,8 @@ public final class DataUtil {
      * @return 结果
      * @return 合并后的结果
      */
-    public static Map<String, List<String>> chains(
-            final Collection<Map<String, List<String>>> dictChain) {
-
-        if (dictChain == null || dictChain.isEmpty()) {
-            return new HashMap<>();
-        }
-
-        Iterator<Map<String, List<String>>> iterator = dictChain.iterator();
-
-        // 第一层词典作为起始数据
-        Map<String, List<String>> current = iterator.next();
-
-        // 后续层词典按顺序合并
-        while (iterator.hasNext()) {
-            Map<String, List<String>> nextDict = iterator.next();
-            Map<String, List<String>> merged = new HashMap<String, List<String>>();
-
-            for (Map.Entry<String, List<String>> entry : current.entrySet()) {
-                String key = entry.getKey();
-                List<String> values = entry.getValue();
-
-                Set<String> nextCandidatesSet = new LinkedHashSet<String>();
-
-                for (int i = 0; i < values.size(); i++) {
-                    String midValue = values.get(i);
-                    List<String> nextList = nextDict.get(midValue);
-                    if (nextList != null && !nextList.isEmpty()) {
-                        nextCandidatesSet.addAll(nextList);
-                    } else {
-                        // 没有映射时保留原中间值
-                        nextCandidatesSet.add(midValue);
-                    }
-                }
-
-                List<String> deduped = new ArrayList<String>(nextCandidatesSet);
-                merged.put(key, deduped);
-            }
-
-            current = merged;
-        }
-
-        return current;
+    public static Map<String, List<String>> chains(final Collection<Map<String, List<String>>> dictChain) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -244,22 +138,7 @@ public final class DataUtil {
      * @param list 列表
      * @return 结果
      */
-    public static Map<String, List<String>> chainsAndMerge(
-            final List<Map<String, List<String>>> list) {
-        if(CollectionUtil.isEmpty(list)) {
-            return Collections.emptyMap();
-        }
-
-        Map<String, List<String>> dataMap = chains(list);
-
-        // 剩余的直接合并
-        List<Map<String, List<String>>> newMergeList = new ArrayList<>();
-        newMergeList.add(dataMap);
-        for(int i = 1; i < list.size(); i++) {
-            newMergeList.add(list.get(i));
-        }
-
-        return merge(newMergeList);
+    public static Map<String, List<String>> chainsAndMerge(final List<Map<String, List<String>>> list) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

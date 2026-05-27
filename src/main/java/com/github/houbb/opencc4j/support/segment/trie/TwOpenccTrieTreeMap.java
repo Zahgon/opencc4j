@@ -4,7 +4,6 @@ import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.heaven.util.guava.Guavas;
 import com.github.houbb.nlp.common.dfa.tree.impl.AbstractTrieTreeMap;
 import com.github.houbb.opencc4j.support.data.impl.OpenccDatas;
-
 import java.util.Collection;
 import java.util.Map;
 import java.util.Set;
@@ -30,20 +29,11 @@ public class TwOpenccTrieTreeMap extends AbstractTrieTreeMap {
 
     @Override
     protected Map getStaticVolatileMap() {
-        return innerWordMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     protected Collection<String> getWordCollection() {
-        Set<String> resultSet = Guavas.newHashSet();
-
-        //1. 简体词组的 keys
-        resultSet.addAll(OpenccDatas.twStPhrase().data().getDataMap().keySet());
-
-        //2. 繁体词组的 keys
-        resultSet.addAll(OpenccDatas.twTsPhrase().data().getDataMap().keySet());
-
-        return resultSet;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

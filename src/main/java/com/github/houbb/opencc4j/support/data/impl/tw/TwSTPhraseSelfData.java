@@ -4,7 +4,6 @@ import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.impl.AbstractData;
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
-
 import java.util.List;
 import java.util.Map;
 
@@ -24,7 +23,6 @@ public class TwSTPhraseSelfData extends AbstractData {
     static {
         synchronized (TwSTPhraseSelfData.class) {
             DATA_INFO = new DataInfo();
-
             Map<String, List<String>> data = DataUtil.buildDataMap("/data/dictionary/TWPhrases.txt");
             DATA_INFO.setDataMap(data);
             DATA_INFO.setName("中国台湾简体转繁体自身词组数据");
@@ -33,7 +31,6 @@ public class TwSTPhraseSelfData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

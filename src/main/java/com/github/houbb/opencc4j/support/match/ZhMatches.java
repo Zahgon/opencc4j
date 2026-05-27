@@ -14,7 +14,7 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch simpleAny() {
-        return new SimpleZhMatchAny();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -22,7 +22,7 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch simpleAll() {
-        return new SimpleZhMatchAll();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -30,7 +30,7 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch simpleOverHalf() {
-        return new SimpleZhMatchOverHalf();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -38,7 +38,7 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch traditionalAny() {
-        return new TraditionalZhMatchAny();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -46,7 +46,7 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch traditionalAll() {
-        return new TraditionalZhMatchAll();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -54,8 +54,6 @@ public final class ZhMatches {
      * @return 实现
      */
     public static ZhMatch traditionalOverHalf() {
-        return new TraditionalZhMatchOverHalf();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
-
 }

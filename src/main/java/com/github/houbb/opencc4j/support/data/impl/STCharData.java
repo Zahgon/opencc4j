@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.data.impl;
 
 import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.model.data.DataInfo;
-
 import java.util.List;
 import java.util.Map;
 
@@ -28,7 +27,6 @@ public class STCharData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

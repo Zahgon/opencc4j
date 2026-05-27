@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.segment.impl;
 
 import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.util.InnerCharUtils;
-
 import java.util.List;
 
 /**
@@ -20,7 +19,6 @@ public class CharSegment extends AbstractSegment {
 
     @Override
     protected List<String> doSeg(final String original) {
-        return InnerCharUtils.toCharList(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

@@ -11,7 +11,6 @@ import com.github.houbb.opencc4j.support.data.impl.tw.TwSTCharSelfData;
 import com.github.houbb.opencc4j.support.data.impl.tw.TwSTPhraseSelfData;
 import com.github.houbb.opencc4j.support.data.impl.tw.TwTSCharSelfData;
 import com.github.houbb.opencc4j.support.data.impl.tw.TwTSPhraseSelfData;
-
 import java.util.List;
 import java.util.Map;
 
@@ -26,25 +25,21 @@ public class DataMapHkSelf extends AbstractDataMap {
 
     @Override
     public Map<String, List<String>> tsPhrase() {
-        final Data data = new HkTSPhraseSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> tsChar() {
-        final Data data = new HkTSCharSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stPhrase() {
-        final Data data = new HkSTPhraseSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stChar() {
-        final Data data = new HkSTCharSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

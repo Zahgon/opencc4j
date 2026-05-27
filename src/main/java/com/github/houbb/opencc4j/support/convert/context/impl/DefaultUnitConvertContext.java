@@ -1,7 +1,6 @@
 package com.github.houbb.opencc4j.support.convert.context.impl;
 
 import com.github.houbb.opencc4j.support.convert.context.UnitConvertContext;
-
 import java.util.List;
 import java.util.Map;
 
@@ -30,28 +29,28 @@ public class DefaultUnitConvertContext implements UnitConvertContext {
 
     @Override
     public String getUnit() {
-        return unit;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setUnit(String unit) {
-        this.unit = unit;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> getCharData() {
-        return charData;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setCharData(Map<String, List<String>> charData) {
-        this.charData = charData;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> getPhraseData() {
-        return phraseData;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public void setPhraseData(Map<String, List<String>> phraseData) {
-        this.phraseData = phraseData;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

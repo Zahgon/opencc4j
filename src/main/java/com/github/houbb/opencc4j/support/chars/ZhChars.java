@@ -12,8 +12,6 @@ public class ZhChars {
      * @return 实现
      */
     public static ZhChar defaults() {
-        return new ZhCharDefault();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
-
 }

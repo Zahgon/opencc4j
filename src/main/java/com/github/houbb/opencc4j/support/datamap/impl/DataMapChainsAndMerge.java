@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.datamap.impl;
 
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
 import com.github.houbb.opencc4j.support.datamap.IDataMap;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
@@ -23,38 +22,21 @@ public class DataMapChainsAndMerge extends AbstractDataMap {
 
     @Override
     public Map<String, List<String>> tsPhrase() {
-        List<Map<String, List<String>>> list = new ArrayList<>();
-        for(IDataMap dataMap : dataMaps) {
-            list.add(dataMap.tsPhrase());
-        }
-        return DataUtil.chainsAndMerge(list);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> tsChar() {
-        List<Map<String, List<String>>> list = new ArrayList<>();
-        for(IDataMap dataMap : dataMaps) {
-            list.add(dataMap.tsChar());
-        }
-        return DataUtil.chainsAndMerge(list);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stPhrase() {
-        List<Map<String, List<String>>> list = new ArrayList<>();
-        for(IDataMap dataMap : dataMaps) {
-            list.add(dataMap.stPhrase());
-        }
-        return DataUtil.chainsAndMerge(list);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stChar() {
-        List<Map<String, List<String>>> list = new ArrayList<>();
-        for(IDataMap dataMap : dataMaps) {
-            list.add(dataMap.stChar());
-        }
-        return DataUtil.chainsAndMerge(list);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

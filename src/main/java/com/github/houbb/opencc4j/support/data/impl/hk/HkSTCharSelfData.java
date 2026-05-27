@@ -3,7 +3,6 @@ package com.github.houbb.opencc4j.support.data.impl.hk;
 import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.impl.AbstractData;
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
-
 import java.util.List;
 import java.util.Map;
 
@@ -29,7 +28,6 @@ public class HkSTCharSelfData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

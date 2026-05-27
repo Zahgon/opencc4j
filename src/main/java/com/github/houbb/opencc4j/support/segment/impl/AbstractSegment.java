@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.segment.impl;
 
 import com.github.houbb.heaven.util.lang.StringUtil;
 import com.github.houbb.opencc4j.support.segment.Segment;
-
 import java.util.Collections;
 import java.util.List;
 
@@ -22,11 +21,6 @@ public abstract class AbstractSegment implements Segment {
 
     @Override
     public List<String> seg(String original) {
-        if(StringUtil.isEmpty(original)) {
-            return Collections.emptyList();
-        }
-
-        return this.doSeg(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

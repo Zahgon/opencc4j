@@ -30,3 +30,8 @@ target/
 .DS_Store
 Thumbs.db
 
+
+.aider*
+logs/
+.commit0_scripts/
+.github/workflows/

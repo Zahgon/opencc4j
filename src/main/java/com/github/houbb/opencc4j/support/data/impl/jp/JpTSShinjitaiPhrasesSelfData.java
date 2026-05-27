@@ -4,7 +4,6 @@ import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.impl.AbstractData;
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
 import com.github.houbb.opencc4j.support.data.impl.hk.HkSTPhraseSelfData;
-
 import java.util.List;
 import java.util.Map;
 
@@ -22,7 +21,6 @@ public class JpTSShinjitaiPhrasesSelfData extends AbstractData {
     static {
         synchronized (HkSTPhraseSelfData.class) {
             DATA_INFO = new DataInfo();
-
             Map<String, List<String>> dataTw = DataUtil.buildDataMap("/data/dictionary/JPShinjitaiPhrases.txt");
             DATA_INFO.setDataMap(dataTw);
             DATA_INFO.setName("日本新日文到标准繁体自身词组数据");
@@ -31,7 +29,6 @@ public class JpTSShinjitaiPhrasesSelfData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

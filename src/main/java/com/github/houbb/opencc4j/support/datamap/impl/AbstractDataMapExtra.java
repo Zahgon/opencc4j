@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.datamap.impl;
 
 import com.github.houbb.heaven.util.util.MapUtil;
 import com.github.houbb.opencc4j.support.datamap.IDataMap;
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
@@ -22,8 +21,11 @@ public abstract class AbstractDataMapExtra extends AbstractDataMap {
      * @since 0.13.1
      */
     private volatile Map<String, List<String>> tsPhrase;
+
     private volatile Map<String, List<String>> tsChar;
+
     private volatile Map<String, List<String>> stPhrase;
+
     private volatile Map<String, List<String>> stChar;
 
     public AbstractDataMapExtra(IDataMap baseDataMap) {
@@ -35,11 +37,13 @@ public abstract class AbstractDataMapExtra extends AbstractDataMap {
      * @return 结果
      */
     protected abstract Map<String, List<String>> tsPhraseExtra();
+
     /**
      * 繁体-》简体 单个字
      * @return 结果
      */
     protected abstract Map<String, List<String>> tsCharExtra();
+
     /**
      * 简体-》繁体 词组
      * @return 结果
@@ -52,59 +56,27 @@ public abstract class AbstractDataMapExtra extends AbstractDataMap {
      */
     protected abstract Map<String, List<String>> stCharExtra();
 
-
     @Override
     public synchronized Map<String, List<String>> tsPhrase() {
-        if(tsPhrase != null) {
-            return tsPhrase;
-        }
-
-        tsPhrase = buildAllMap(baseDataMap.tsPhrase(), tsPhraseExtra());
-
-        return tsPhrase;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public synchronized Map<String, List<String>> tsChar() {
-        if(tsChar != null) {
-            return tsChar;
-        }
-
-        tsChar = buildAllMap(baseDataMap.tsChar(), tsCharExtra());
-        return tsChar;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public synchronized Map<String, List<String>> stPhrase() {
-        if(stPhrase != null) {
-            return stPhrase;
-        }
-
-        stPhrase = buildAllMap(baseDataMap.stPhrase(), stPhraseExtra());
-
-        return stPhrase;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public synchronized Map<String, List<String>> stChar() {
-        if(stChar != null) {
-            return stChar;
-        }
-
-        stChar = buildAllMap(baseDataMap.stChar(), stCharExtra());
-        return stChar;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     protected Map<String, List<String>> buildAllMap(Map<String, List<String>> base, Map<String, List<String>> extra) {
-        if(MapUtil.isEmpty(extra)) {
-            return base;
-        }
-
-        Map<String, List<String>> resultMap = new HashMap<>();
-        if(MapUtil.isNotEmpty(base)) {
-            resultMap.putAll(base);
-        }
-        resultMap.putAll(extra);
-        return resultMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

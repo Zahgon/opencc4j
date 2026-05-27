@@ -4,7 +4,6 @@ import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.impl.AbstractData;
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
-
 import java.util.List;
 import java.util.Map;
 
@@ -24,7 +23,6 @@ public class HkSTPhraseSelfData extends AbstractData {
     static {
         synchronized (HkSTPhraseSelfData.class) {
             DATA_INFO = new DataInfo();
-
             Map<String, List<String>> dataTw = DataUtil.buildDataMap("/data/dictionary/HKVariantsRevPhrases.txt");
             DATA_INFO.setDataMap(dataTw);
             DATA_INFO.setName("中国香港简体转繁体自身词组数据");
@@ -33,7 +31,6 @@ public class HkSTPhraseSelfData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

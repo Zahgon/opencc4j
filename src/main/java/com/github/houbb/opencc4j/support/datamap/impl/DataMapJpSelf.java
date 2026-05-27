@@ -8,7 +8,6 @@ import com.github.houbb.opencc4j.support.data.impl.jp.JpSTCharSelfData;
 import com.github.houbb.opencc4j.support.data.impl.jp.JpTSCharReverseSelfData;
 import com.github.houbb.opencc4j.support.data.impl.jp.JpTSShinjitaiCharSelfData;
 import com.github.houbb.opencc4j.support.data.impl.jp.JpTSShinjitaiPhrasesSelfData;
-
 import java.util.Collections;
 import java.util.List;
 import java.util.Map;
@@ -24,29 +23,21 @@ public class DataMapJpSelf extends AbstractDataMap {
 
     @Override
     public Map<String, List<String>> tsPhrase() {
-        final Data data = new JpTSShinjitaiPhrasesSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> tsChar() {
-        // 两个简体
-        final Data jpTSShinjitaiCharSelfData = new JpTSShinjitaiCharSelfData();
-        final Data jpTSCharReverseSelfData = new JpTSCharReverseSelfData();
-
-        return DataUtil.merge(jpTSShinjitaiCharSelfData.data().getDataMap(), jpTSCharReverseSelfData.data().getDataMap());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stPhrase() {
-        // 没有
-        return Collections.emptyMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     @Override
     public Map<String, List<String>> stChar() {
-        final Data data = new JpSTCharSelfData();
-        return data.data().getDataMap();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

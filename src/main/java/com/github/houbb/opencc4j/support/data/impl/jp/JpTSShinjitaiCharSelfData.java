@@ -5,12 +5,10 @@ import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.impl.AbstractData;
 import com.github.houbb.opencc4j.support.data.impl.DataUtil;
 import com.github.houbb.opencc4j.support.data.impl.hk.HkTSCharSelfData;
-
 import java.util.List;
 import java.util.Map;
 
 /**
- *
  * @author binbin.hou
  * @since 1.13.0
  */
@@ -33,7 +31,6 @@ public class JpTSShinjitaiCharSelfData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

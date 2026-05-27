@@ -13,7 +13,8 @@ import com.github.houbb.opencc4j.support.segment.Segment;
  */
 public final class Segments {
 
-    private Segments(){}
+    private Segments() {
+    }
 
     /**
      * 直接拆分为单个字符
@@ -21,7 +22,7 @@ public final class Segments {
      * @since 1.4.0
      */
     public static Segment chars() {
-        return Instances.singleton(CharSegment.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -30,7 +31,7 @@ public final class Segments {
      * @since 0.1.5
      */
     public static Segment huaBan() {
-        return Instances.singleton(HuaBanSegment.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -39,7 +40,7 @@ public final class Segments {
      * @since 0.1.5
      */
     public static Segment fastForward() {
-        return Instances.singleton(FastForwardSegment.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -48,7 +49,7 @@ public final class Segments {
      * @since 1.7.0
      */
     public static Segment twFastForward() {
-        return Instances.singleton(TwFastForwardSegment.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -58,7 +59,7 @@ public final class Segments {
      * @since 1.4.0
      */
     public static Segment defaults() {
-        return fastForward();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -69,7 +70,7 @@ public final class Segments {
      * @since 1.9.0
      */
     public static Segment dataMapFastForward(final IDataMap dataMap) {
-        return new DataMapFastForwardSegment(dataMap);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -78,7 +79,7 @@ public final class Segments {
      * @since 1.12.0
      */
     public static Segment hkFastForward() {
-        return new DataMapFastForwardSegment(DataMaps.hongKong());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -87,7 +88,7 @@ public final class Segments {
      * @since 1.12.0
      */
     public static Segment hkSelfFastForward() {
-        return new DataMapFastForwardSegment(DataMaps.hongKongSelf());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -96,7 +97,7 @@ public final class Segments {
      * @since 1.13.0
      */
     public static Segment jpSelfFastForward() {
-        return new DataMapFastForwardSegment(DataMaps.japanSelf());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -105,7 +106,6 @@ public final class Segments {
      * @since 1.13.0
      */
     public static Segment jpFastForward() {
-        return new DataMapFastForwardSegment(DataMaps.japan());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

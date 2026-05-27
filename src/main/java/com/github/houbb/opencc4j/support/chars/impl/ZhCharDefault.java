@@ -2,7 +2,6 @@ package com.github.houbb.opencc4j.support.chars.impl;
 
 import com.github.houbb.opencc4j.support.chars.ZhChar;
 import com.github.houbb.opencc4j.util.InnerCharUtils;
-
 import java.util.List;
 
 /**
@@ -17,7 +16,6 @@ public class ZhCharDefault implements ZhChar {
      * @return 结果
      */
     public List<String> chars(final String text) {
-        return InnerCharUtils.toCharList(text);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

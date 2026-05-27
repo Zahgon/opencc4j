@@ -3,7 +3,6 @@ package com.github.houbb.opencc4j.support.data.impl;
 import com.github.houbb.heaven.annotation.ThreadSafe;
 import com.github.houbb.opencc4j.model.data.DataInfo;
 import com.github.houbb.opencc4j.support.data.Data;
-
 import java.util.List;
 import java.util.Map;
 
@@ -24,7 +23,6 @@ public class TwTSCharData extends AbstractData {
     static {
         synchronized (TwTSCharData.class) {
             DATA_INFO = new DataInfo();
-
             Map<String, List<String>> data = DataUtil.buildDataMap("/data/dictionary/TSCharacters.txt");
             Map<String, List<String>> dataTw = DataUtil.buildDataMapReverse("/data/dictionary/TWVariants.txt");
             Map<String, List<String>> fullData = DataUtil.merge(data, dataTw);
@@ -35,7 +33,6 @@ public class TwTSCharData extends AbstractData {
 
     @Override
     public DataInfo data() {
-        return DATA_INFO;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

@@ -5,7 +5,6 @@ import com.github.houbb.opencc4j.core.ZhConvertCoreContext;
 import com.github.houbb.opencc4j.support.datamap.IDataMap;
 import com.github.houbb.opencc4j.support.match.ZhMatch;
 import com.github.houbb.opencc4j.util.InnerCharUtils;
-
 import java.util.List;
 
 public abstract class AbstractZhMatch implements ZhMatch {
@@ -14,13 +13,7 @@ public abstract class AbstractZhMatch implements ZhMatch {
 
     @Override
     public boolean match(String text, ZhConvertCoreContext context) {
-        if(StringUtil.isEmpty(text)) {
-            return false;
-        }
-
-        List<String> chars = context.zhChars().chars(text);
-
-        return doMatch(text, chars, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -30,40 +23,14 @@ public abstract class AbstractZhMatch implements ZhMatch {
      * @return 结果
      */
     protected boolean isChinese(String charSeg, ZhConvertCoreContext context) {
-        if(StringUtil.isEmpty(charSeg)) {
-            return false;
-        }
-
-        // 遍历
-        return InnerCharUtils.isChineseForSingle(charSeg);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     protected boolean isTraditional(String charSeg, ZhConvertCoreContext context) {
-        if(!isChinese(charSeg, context)) {
-            return false;
-        }
-
-        // 中文简体字符集中包含
-        final IDataMap dataMap = context.dataMap();
-        if(dataMap.tChars().contains(charSeg)) {
-            return true;
-        }
-
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     protected boolean isSimple(String charSeg, ZhConvertCoreContext context) {
-        if(!isChinese(charSeg, context)) {
-            return false;
-        }
-
-        // 中文简体字符集中包含
-        final IDataMap dataMap = context.dataMap();
-        if(dataMap.sChars().contains(charSeg)) {
-            return true;
-        }
-
-        return false;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

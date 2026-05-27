@@ -10,7 +10,6 @@ public class TraditionalZhMatchAny extends AbstractZhMatchAny {
 
     @Override
     protected boolean matchCondition(String fullText, String chars, ZhConvertCoreContext context) {
-        return super.isTraditional(chars, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

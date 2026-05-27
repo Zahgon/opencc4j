@@ -6,7 +6,6 @@ import com.github.houbb.nlp.common.segment.impl.CommonSegments;
 import com.github.houbb.opencc4j.support.datamap.IDataMap;
 import com.github.houbb.opencc4j.support.segment.trie.DataMapTrieTreeMap;
 import com.github.houbb.opencc4j.support.segment.trie.OpenccTrieTreeMap;
-
 import java.util.List;
 
 /**
@@ -30,7 +29,6 @@ public class DataMapFastForwardSegment extends AbstractSegment {
 
     @Override
     protected List<String> doSeg(String original) {
-        return SEGMENT.segment(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

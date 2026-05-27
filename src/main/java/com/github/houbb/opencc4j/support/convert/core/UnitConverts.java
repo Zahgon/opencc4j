@@ -1,6 +1,5 @@
 package com.github.houbb.opencc4j.support.convert.core;
 
-
 import com.github.houbb.opencc4j.support.convert.core.impl.DefaultUnitConvert;
 
 /**
@@ -16,7 +15,6 @@ public class UnitConverts {
      * @return 实现
      */
     public static UnitConvert defaults() {
-        return new DefaultUnitConvert();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

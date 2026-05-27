@@ -10,7 +10,6 @@ public class SimpleZhMatchAll extends AbstractZhMatchAll {
 
     @Override
     protected boolean matchCondition(String fullText, String chars, ZhConvertCoreContext context) {
-        return super.isSimple(chars, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

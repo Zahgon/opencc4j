@@ -14,7 +14,8 @@ public final class OpenccDatas {
      * 私有化构造器
      * @since 0.1.5
      */
-    private OpenccDatas(){}
+    private OpenccDatas() {
+    }
 
     /**
      * 简体转繁体单字
@@ -22,7 +23,7 @@ public final class OpenccDatas {
      * @since 0.1.5
      */
     public static Data stChar() {
-        return Instances.singleton(STCharData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -31,7 +32,7 @@ public final class OpenccDatas {
      * @since 0.1.5
      */
     public static Data tsChar() {
-        return Instances.singleton(TSCharData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -40,7 +41,7 @@ public final class OpenccDatas {
      * @since 0.1.5
      */
     public static Data tsPhrase() {
-        return Instances.singleton(TSPhraseData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -49,7 +50,7 @@ public final class OpenccDatas {
      * @since 0.1.5
      */
     public static Data stPhrase() {
-        return Instances.singleton(STPhraseData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -58,7 +59,7 @@ public final class OpenccDatas {
      * @since 1.7.0
      */
     public static Data twStChar() {
-        return Instances.singleton(TwSTCharData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -67,7 +68,7 @@ public final class OpenccDatas {
      * @since 1.7.0
      */
     public static Data twTsChar() {
-        return Instances.singleton(TwTSCharData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -76,7 +77,7 @@ public final class OpenccDatas {
      * @since 1.7.0
      */
     public static Data twTsPhrase() {
-        return Instances.singleton(TwTSPhraseData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -85,7 +86,6 @@ public final class OpenccDatas {
      * @since 1.7.0
      */
     public static Data twStPhrase() {
-        return Instances.singleton(TwSTPhraseData.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

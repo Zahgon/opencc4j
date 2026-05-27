@@ -47,60 +47,54 @@ public class ZhConvertCoreContext {
     private ZhMatch isTraditionalMatch;
 
     public static ZhConvertCoreContext newInstance() {
-        return new ZhConvertCoreContext();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public Segment segment() {
-        return segment;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext segment(Segment segment) {
-        this.segment = segment;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public IDataMap dataMap() {
-        return dataMap;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext dataMap(IDataMap dataMap) {
-        this.dataMap = dataMap;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public UnitConvert unitConvert() {
-        return unitConvert;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext unitConvert(UnitConvert unitConvert) {
-        this.unitConvert = unitConvert;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhChar zhChars() {
-        return zhChars;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext zhChars(ZhChar zhChars) {
-        this.zhChars = zhChars;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhMatch isSimpleMatch() {
-        return isSimpleMatch;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext isSimpleMatch(ZhMatch isSimpleMatch) {
-        this.isSimpleMatch = isSimpleMatch;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhMatch isTraditionalMatch() {
-        return isTraditionalMatch;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     public ZhConvertCoreContext isTraditionalMatch(ZhMatch isTraditionalMatch) {
-        this.isTraditionalMatch = isTraditionalMatch;
-        return this;
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 }

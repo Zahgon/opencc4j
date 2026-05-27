@@ -3,7 +3,6 @@ package com.github.houbb.opencc4j.util;
 import com.github.houbb.opencc4j.core.impl.ZhConvertBootstrap;
 import com.github.houbb.opencc4j.support.datamap.impl.DataMaps;
 import com.github.houbb.opencc4j.support.segment.impl.Segments;
-
 import java.util.List;
 
 /**
@@ -18,27 +17,20 @@ public final class ZhJpConverterUtil {
      *  zh converter util
      * @since 1.13.0
      */
-    private ZhJpConverterUtil(){}
+    private ZhJpConverterUtil() {
+    }
 
     /**
      * 基于中国简体=》繁体=》日文 的繁简体转换
      * @since 1.13.0
      */
-    private static final ZhConvertBootstrap DEFAULT_BOOTSTRAP = ZhConvertBootstrap
-            .newInstance()
-            .segment(Segments.jpFastForward())
-            .dataMap(DataMaps.japan())
-            .init();
+    private static final ZhConvertBootstrap DEFAULT_BOOTSTRAP = ZhConvertBootstrap.newInstance().segment(Segments.jpFastForward()).dataMap(DataMaps.japan()).init();
 
     /**
      * 基于 繁体=》日文 繁简体转换
      * @since 1.13.0
      */
-    private static final ZhConvertBootstrap JP_SELF_BS = ZhConvertBootstrap
-            .newInstance()
-            .segment(Segments.jpSelfFastForward())
-            .dataMap(DataMaps.japanSelf())
-            .init();
+    private static final ZhConvertBootstrap JP_SELF_BS = ZhConvertBootstrap.newInstance().segment(Segments.jpSelfFastForward()).dataMap(DataMaps.japanSelf()).init();
 
     /**
      * 是否为中文字符
@@ -47,7 +39,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isChinese(final char c) {
-        return DEFAULT_BOOTSTRAP.isChinese(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -60,7 +52,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isChinese(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isChinese(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -73,9 +65,8 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean containsChinese(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsChinese(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 
     /**
      * 是否为简体中文字符
@@ -84,7 +75,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isSimple(final char c) {
-        return DEFAULT_BOOTSTRAP.isSimple(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -94,7 +85,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isSimple(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isSimple(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -106,7 +97,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean containsSimple(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsSimple(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -116,7 +107,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isTraditional(final char c) {
-        return DEFAULT_BOOTSTRAP.isTraditional(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -126,7 +117,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean isTraditional(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isTraditional(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -138,7 +129,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static boolean containsTraditional(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsTraditional(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -148,7 +139,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static List<String> simpleList(final String original) {
-        return DEFAULT_BOOTSTRAP.simpleList(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -158,7 +149,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static List<String> traditionalList(final String original) {
-        return DEFAULT_BOOTSTRAP.traditionalList(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -169,8 +160,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static String toSimple(final String original) {
-        String temp = JP_SELF_BS.toSimple(original);
-        return ZhConverterUtil.toSimple(temp);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -181,8 +171,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static String toTraditional(final String original) {
-        String temp = ZhConverterUtil.toTraditional(original);
-        return JP_SELF_BS.toTraditional(temp);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -192,7 +181,7 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static List<String> toTraditional(final char c) {
-        return DEFAULT_BOOTSTRAP.toTraditional(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -202,7 +191,6 @@ public final class ZhJpConverterUtil {
      * @since 1.13.0
      */
     public static List<String> toSimple(final char c) {
-        return DEFAULT_BOOTSTRAP.toSimple(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

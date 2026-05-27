@@ -3,7 +3,6 @@ package com.github.houbb.opencc4j.support.datamap.impl;
 import com.github.houbb.heaven.support.instance.impl.Instances;
 import com.github.houbb.heaven.util.util.ArrayUtil;
 import com.github.houbb.opencc4j.support.datamap.IDataMap;
-
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
@@ -17,7 +16,8 @@ import java.util.List;
  */
 public final class DataMaps {
 
-    private DataMaps(){}
+    private DataMaps() {
+    }
 
     /**
      * 默认实现策略
@@ -25,7 +25,7 @@ public final class DataMaps {
      * @since 1.5.2
      */
     public static IDataMap defaults() {
-        return Instances.singleton(DataMapDefault.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -34,7 +34,7 @@ public final class DataMaps {
      * @since 1.7.0
      */
     public static IDataMap taiwan() {
-        return Instances.singleton(DataMapTaiwan.class);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -43,7 +43,7 @@ public final class DataMaps {
      * @since 1.12.0
      */
     public static IDataMap taiwanSelf() {
-        return new DataMapTaiwanSelf();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -52,7 +52,7 @@ public final class DataMaps {
      * @since 1.12.0
      */
     public static IDataMap hongKongSelf() {
-        return new DataMapHkSelf();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -61,7 +61,7 @@ public final class DataMaps {
      * @since 1.12.0
      */
     public static IDataMap hongKong() {
-        return chains(defaults(), hongKongSelf());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -70,7 +70,7 @@ public final class DataMaps {
      * @since 1.13.0
      */
     public static IDataMap japan() {
-        return chains(defaults(), japanSelf());
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -79,11 +79,10 @@ public final class DataMaps {
      * @since 1.13.0
      */
     public static IDataMap japanSelf() {
-        return new DataMapJpSelf();
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     //----------------------------------------------------------------------
-
     /**
      * 链式
      * @param dataMap 数据
@@ -91,11 +90,8 @@ public final class DataMaps {
      * @return 结果
      * @since 1.12.0
      */
-    public static IDataMap chains(final IDataMap dataMap,
-                                  final IDataMap ... others) {
-        List<IDataMap> dataMapList = buildDataMapList(dataMap, others);
-
-        return new DataMapChains(dataMapList);
+    public static IDataMap chains(final IDataMap dataMap, final IDataMap... others) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -105,11 +101,8 @@ public final class DataMaps {
      * @return 结果
      * @since 1.12.0
      */
-    public static IDataMap merge(final IDataMap dataMap,
-                                  final IDataMap ... others) {
-        List<IDataMap> dataMapList = buildDataMapList(dataMap, others);
-
-        return new DataMapMerge(dataMapList);
+    public static IDataMap merge(final IDataMap dataMap, final IDataMap... others) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -119,18 +112,14 @@ public final class DataMaps {
      * @return 结果
      * @since 1.12.0
      */
-    public static IDataMap chainsAndMerge(final IDataMap dataMap,
-                                 final IDataMap ... others) {
-        List<IDataMap> dataMapList = buildDataMapList(dataMap, others);
-
-        return new DataMapChainsAndMerge(dataMapList);
+    public static IDataMap chainsAndMerge(final IDataMap dataMap, final IDataMap... others) {
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
-    private static List<IDataMap> buildDataMapList(final IDataMap dataMap,
-                                            final IDataMap ... others) {
+    private static List<IDataMap> buildDataMapList(final IDataMap dataMap, final IDataMap... others) {
         List<IDataMap> resultList = new ArrayList<>();
         resultList.add(dataMap);
-        if(ArrayUtil.isNotEmpty(others)) {
+        if (ArrayUtil.isNotEmpty(others)) {
             resultList.addAll(Arrays.asList(others));
         }
         return resultList;

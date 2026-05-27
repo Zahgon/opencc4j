@@ -3,7 +3,6 @@ package com.github.houbb.opencc4j.util;
 import com.github.houbb.opencc4j.core.impl.ZhConvertBootstrap;
 import com.github.houbb.opencc4j.support.segment.Segment;
 import com.github.houbb.opencc4j.support.segment.impl.Segments;
-
 import java.util.List;
 
 /**
@@ -21,7 +20,8 @@ public final class ZhConverterUtil {
      *  zh converter util
      * @since 1.0.0
      */
-    private ZhConverterUtil(){}
+    private ZhConverterUtil() {
+    }
 
     /**
      * 默认引导类
@@ -36,7 +36,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean isChinese(final char c) {
-        return DEFAULT_BOOTSTRAP.isChinese(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -49,7 +49,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean isChinese(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isChinese(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -62,7 +62,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean containsChinese(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsChinese(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -72,7 +72,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean isSimple(final char c) {
-        return DEFAULT_BOOTSTRAP.isSimple(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -82,7 +82,7 @@ public final class ZhConverterUtil {
      * @since 1.4.0
      */
     public static boolean isSimple(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isSimple(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -94,7 +94,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean containsSimple(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsSimple(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -104,7 +104,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean isTraditional(final char c) {
-        return DEFAULT_BOOTSTRAP.isTraditional(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -114,7 +114,7 @@ public final class ZhConverterUtil {
      * @since 1.4.0
      */
     public static boolean isTraditional(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.isTraditional(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -126,7 +126,7 @@ public final class ZhConverterUtil {
      * @since 1.8.0
      */
     public static boolean containsTraditional(final String charOrPhrase) {
-        return DEFAULT_BOOTSTRAP.containsTraditional(charOrPhrase);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -136,7 +136,7 @@ public final class ZhConverterUtil {
      * @since 1.4.0
      */
     public static List<String> simpleList(final String original) {
-        return DEFAULT_BOOTSTRAP.simpleList(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -146,7 +146,7 @@ public final class ZhConverterUtil {
      * @since 1.4.0
      */
     public static List<String> traditionalList(final String original) {
-        return DEFAULT_BOOTSTRAP.traditionalList(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -156,7 +156,7 @@ public final class ZhConverterUtil {
      * @since 1.3.0
      */
     public static String toSimple(final String original) {
-        return DEFAULT_BOOTSTRAP.toSimple(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -166,7 +166,7 @@ public final class ZhConverterUtil {
      * @since 1.3.0
      */
     public static String toTraditional(final String original) {
-        return DEFAULT_BOOTSTRAP.toTraditional(original);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -176,7 +176,7 @@ public final class ZhConverterUtil {
      * @since 1.6.0
      */
     public static List<String> toTraditional(final char c) {
-        return DEFAULT_BOOTSTRAP.toTraditional(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
 
     /**
@@ -186,7 +186,6 @@ public final class ZhConverterUtil {
      * @since 1.6.0
      */
     public static List<String> toSimple(final char c) {
-        return DEFAULT_BOOTSTRAP.toSimple(c);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }

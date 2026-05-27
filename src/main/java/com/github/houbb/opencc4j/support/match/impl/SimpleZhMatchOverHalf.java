@@ -1,7 +1,6 @@
 package com.github.houbb.opencc4j.support.match.impl;
 
 import com.github.houbb.opencc4j.core.ZhConvertCoreContext;
-
 import java.util.List;
 
 /**
@@ -12,7 +11,6 @@ public class SimpleZhMatchOverHalf extends AbstractZhMatchOverHalf {
 
     @Override
     protected boolean matchCondition(String fullText, String chars, ZhConvertCoreContext context) {
-        return super.isSimple(chars, context);
+        throw new UnsupportedOperationException("STUB: not implemented");
     }
-
 }
